@@ -1,0 +1,6 @@
+﻿chart_id,file_name,business_question,chart_type,key_finding,limitation
+01,01_category_bar.png,不同生命周期（TenureGroup）的用户流失率是否存在差异？,bar,0-1年新用户流失率约52%，12年以上老用户约5%，相差约47个百分点。,不能证明生命周期长导致低流失率，可能存在幸存者偏差。
+02,02_behavior_scatter.png,订单次数（OrderCount）与返现金额（CashbackAmount）呈现什么关系？,scatter,流失用户集中在低订单数区域，高订单数用户以未流失为主。,相关关系不等于因果关系，不能证明增加订单就能阻止流失。
+03,03_ordered_line.png,用户生命周期阶段如何影响流失率？,line,流失率从0-1年的52%持续下降至12年以上的5%。,这是有序阶段比较，不是时间趋势，不代表同一批用户随时间的自然演变。
+04,04_composition_chart.png,全部用户中，有投诉和无投诉用户各占多少比例？,pie,无投诉用户占75.7%，有投诉用户占24.3%。,仅展示静态构成比例，不反映投诉率变化趋势。
+05,day06_visualization_summary.png,整体概览：四个核心维度综合分析,dashboard,新用户流失率最高，随生命周期延长下降；无投诉用户占主体。,所有分析基于截面数据，不能推导因果关系。
