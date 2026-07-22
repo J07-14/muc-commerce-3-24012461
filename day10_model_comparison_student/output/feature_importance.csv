@@ -1,0 +1,37 @@
+feature,importance
+num__Tenure,0.6296385159006984
+num__Complain,0.09905770288093002
+num__CashbackAmount,0.09229393269473228
+num__SatisfactionScore,0.05811247704166089
+num__DaySinceLastOrder,0.02673005557573699
+num__NumberOfAddress,0.020998008537166726
+num__OrderAmountHikeFromlastYear,0.017084379662612503
+num__CouponUsed,0.014593327996582096
+num__NumberOfDeviceRegistered,0.01449887263762025
+cat__PreferedOrderCat_Laptop & Accessory,0.011586799929763051
+cat__PreferedOrderCat_Fashion,0.011482543881309643
+cat__MaritalStatus_Married,0.001811888635403379
+num__WarehouseToHome,0.0016752098451861472
+cat__MaritalStatus_Single,0.0004362847805976939
+num__CityTier,0.0
+cat__PreferredLoginDevice_Mobile Phone,0.0
+num__OrderCount,0.0
+num__IsMobileLogin,0.0
+cat__PreferredLoginDevice_Computer,0.0
+num__HourSpendOnApp,0.0
+cat__PreferredPaymentMode_E wallet,0.0
+cat__PreferredPaymentMode_Debit Card,0.0
+cat__PreferredPaymentMode_Credit Card,0.0
+cat__PreferredPaymentMode_Cash on Delivery,0.0
+cat__Gender_Male,0.0
+cat__PreferedOrderCat_Grocery,0.0
+cat__Gender_Female,0.0
+cat__PreferredPaymentMode_UPI,0.0
+cat__PreferedOrderCat_Others,0.0
+cat__PreferedOrderCat_Mobile Phone,0.0
+cat__MaritalStatus_Divorced,0.0
+cat__TenureGroup_0-6个月,0.0
+cat__TenureGroup_13-24个月,0.0
+cat__TenureGroup_24个月以上,0.0
+cat__TenureGroup_7-12个月,0.0
+cat__TenureGroup_新用户,0.0
